@@ -1,22 +1,24 @@
 # Silver Owl Studios
 
-Custom AI Models, Automation services. We design AI agents, workflows and integrations around how each business works, and run them on our own platform.
+**One suite for the whole business, with custom AI when you need it.**
+
+We build the Silver Owl app, which brings customers, work, content and insights together in one place. We also design custom AI models, agents and integrations around how your business works. AI does the groundwork; your team reviews and approves.
 
 ## What we build
 
-| | |
+| Product | What it does |
 |---|---|
-| **Custom AI services** | Customer ML models, AI agents, automations and integrations built around each client's workflows |
-| **Silver Owl app** | One business suite with modules picked by need: CRM, content, insights and more · [app.silverowl.dev](https://app.silverowl.dev) |
-| **Owly** | AI companion for desktop and mobile, powered by the Owly Harness model layer *(in development)* |
-| **Phoenix** | AI chat workspace *(in development)* |
+| **Silver Owl app** | One business suite for CRM, content, research and insights · [app.silverowl.dev](https://app.silverowl.dev) |
+| **Phoenix** | AI agents and automated workflows with permissions, usage limits and human approval steps |
+| **Owly** | AI companion for your desktop *(private alpha)* · [owly.bot](https://owly.bot) |
+| **Custom AI services** | Custom models, agents, automations and integrations built around your tools and workflows |
 
 ## Also from the studio
 
-- **Silver Owl Journal**: daily AI and technology news · [silverowljournal.com](https://silverowljournal.com)
-- **FlockIQ**: IoT poultry monitoring, hardware + SaaS · [flockiq.tech](https://www.flockiq.tech)
+- **Silver Owl Journal**: daily AI and technology news and analysis · [silverowljournal.com](https://silverowljournal.com)
+- **FlockIQ**: poultry farm monitoring with connected sensors *(prototype)* · [flockiq.tech](https://flockiq.tech)
 - **APEX**: AI trading intelligence platform
 
-## Links
+## Get in touch
 
-🌐 [silverowl.dev](https://silverowl.dev) · 📧 info@silverowl.dev
+🌐 [silverowl.dev](https://silverowl.dev) · 📧 [info@silverowl.dev](mailto:info@silverowl.dev)
